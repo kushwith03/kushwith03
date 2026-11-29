@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0C0E,50:064E3B,100:059669&height=200&section=header&text=R%20Khushwith%20Kumar&fontSize=46&fontColor=F4F4F5&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Java%20%26%20Spring%20Boot%20%E2%80%A2%20Full%20Stack&descAlignY=58&descSize=16&descColor=A7F3D0" alt="R Khushwith Kumar Banner" />
+  <img src="./assets/header.svg" alt="R Khushwith Kumar Banner" />
 
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=34D399&center=true&vCenter=true&width=700&lines=Software+Engineer+%40+Standard+Chartered+(iBank);Java+17+%E2%80%A2+Spring+Boot+%E2%80%A2+Microservices;Node.js+%E2%80%A2+PostgreSQL+%E2%80%A2+Redis+%E2%80%A2+Next.js;277%2B+LeetCode+DSA+in+Java" alt="Typing SVG" />
 
@@ -109,5 +109,5 @@ Software Engineer at **Standard Chartered** (*Digital Banking — iBank & WRB*) 
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:059669,50:064E3B,100:0B0C0E&height=110&section=footer" alt="Footer Wave" />
+  <img src="./assets/footer.svg" alt="Footer Wave" />
 </div>

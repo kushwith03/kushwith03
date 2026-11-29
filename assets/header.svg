@@ -1,0 +1,22 @@
+<svg width="1000" height="200" viewBox="0 0 1000 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0C0E" />
+      <stop offset="55%" stop-color="#064E3B" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <path d="M0 0 H1000 V155 Q750 200 500 165 T0 175 Z" fill="url(#bgGrad)" />
+  <path d="M0 0 H1000 V155 Q750 200 500 165 T0 175 Z" fill="url(#grid)" />
+
+  <text x="500" y="92" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="800" fill="#F4F4F5" letter-spacing="-1">
+    R Khushwith Kumar
+  </text>
+  <text x="500" y="130" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#A7F3D0" letter-spacing="1.5">
+    SOFTWARE ENGINEER • JAVA &amp; SPRING BOOT • FULL STACK
+  </text>
+</svg>
