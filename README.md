@@ -18,10 +18,10 @@
       <img src="https://img.shields.io/badge/LeetCode-277%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
     </a>
     <a href="https://drive.google.com/file/d/1yCQ0vSUmJ9_0RSv4VUFcSNqqwUekYcDg/view?usp=sharing" target="_blank">
-      <img src="https://img.shields.io/badge/Resume-PDF-111827?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" />
+      <img src="https://img.shields.io/badge/Resume-111827?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" />
     </a>
     <a href="mailto:kushwith03@gmail.com">
-      <img src="https://img.shields.io/badge/Email-kushwith03%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+      <img src="https://img.shields.io/badge/kushwith03%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
 </div>
