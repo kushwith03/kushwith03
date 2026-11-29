@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="./assets/header.svg?v=2" alt="R Khushwith Kumar Banner" />
+  <img src="./assets/header.svg?v=2" width="100%" alt="R Khushwith Kumar Banner" />
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=34D399&center=true&vCenter=true&width=700&lines=Software+Engineer+%40+Standard+Chartered+(iBank);Java+17+%E2%80%A2+Spring+Boot+%E2%80%A2+Microservices;Node.js+%E2%80%A2+PostgreSQL+%E2%80%A2+Redis+%E2%80%A2+Next.js;277%2B+LeetCode+DSA+in+Java" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=34D399&center=true&vCenter=true&width=600&lines=Software+Engineer+%40+Standard+Chartered+(iBank);Java+17+%E2%80%A2+Spring+Boot+%E2%80%A2+Microservices;Node.js+%E2%80%A2+PostgreSQL+%E2%80%A2+Redis+%E2%80%A2+Next.js;277%2B+LeetCode+DSA+in+Java" alt="Typing SVG" />
 
   <p>
     <b>Bengaluru, India</b> &bull; <b>B.E. CSE (Data Science), RNSIT (8.57 CGPA)</b>
@@ -109,5 +109,5 @@ Software Engineer at **Standard Chartered** (*Digital Banking — iBank & WRB*) 
 </div>
 
 <div align="center">
-  <img src="./assets/footer.svg?v=2" alt="Footer Wave" />
+  <img src="./assets/footer.svg?v=2" width="100%" alt="Footer Wave" />
 </div>
