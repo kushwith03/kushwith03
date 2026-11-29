@@ -10,13 +10,52 @@
     </pattern>
   </defs>
 
-  <path d="M0 0 H1000 V155 Q750 200 500 165 T0 175 Z" fill="url(#bgGrad)" />
-  <path d="M0 0 H1000 V155 Q750 200 500 165 T0 175 Z" fill="url(#grid)" />
+  <!-- Back subtle translucent wave -->
+  <path fill="#059669" fill-opacity="0.28">
+    <animate
+      attributeName="d"
+      dur="7s"
+      repeatCount="indefinite"
+      values="
+        M0 0 H1000 V168 Q750 198 500 168 T0 176 Z;
+        M0 0 H1000 V176 Q750 148 500 176 T0 162 Z;
+        M0 0 H1000 V168 Q750 198 500 168 T0 176 Z
+      "
+    />
+  </path>
 
-  <text x="500" y="92" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="800" fill="#F4F4F5" letter-spacing="-1">
+  <!-- Main waving banner -->
+  <path fill="url(#bgGrad)">
+    <animate
+      attributeName="d"
+      dur="5.5s"
+      repeatCount="indefinite"
+      values="
+        M0 0 H1000 V155 Q750 195 500 162 T0 172 Z;
+        M0 0 H1000 V172 Q750 142 500 172 T0 155 Z;
+        M0 0 H1000 V155 Q750 195 500 162 T0 172 Z
+      "
+    />
+  </path>
+
+  <!-- Subtle grid overlay -->
+  <path fill="url(#grid)">
+    <animate
+      attributeName="d"
+      dur="5.5s"
+      repeatCount="indefinite"
+      values="
+        M0 0 H1000 V155 Q750 195 500 162 T0 172 Z;
+        M0 0 H1000 V172 Q750 142 500 172 T0 155 Z;
+        M0 0 H1000 V155 Q750 195 500 162 T0 172 Z
+      "
+    />
+  </path>
+
+  <text x="500" y="90" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="800" fill="#F4F4F5" letter-spacing="-1">
     R Khushwith Kumar
   </text>
-  <text x="500" y="130" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#A7F3D0" letter-spacing="1.5">
+  <text x="500" y="128" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#A7F3D0" letter-spacing="1.5">
     SOFTWARE ENGINEER • JAVA &amp; SPRING BOOT • FULL STACK
   </text>
 </svg>
